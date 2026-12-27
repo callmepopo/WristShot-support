@@ -11,6 +11,16 @@ WristShot is a standalone Apple Watch app that starts and stops recording on DJI
 - Watch: watchOS 11 or later; Apple Watch Series 6 or later, SE (2nd generation) or later, all Ultra models.
 - Double Tap: built in on Series 9 or later, Ultra 2 or later, and SE (3rd generation). On Series 6–8, SE (2nd generation) and Ultra (1st generation), use AssistiveTouch gestures.
 
+## Install it on your watch
+
+WristShot runs only on Apple Watch. After you get it from the App Store on iPhone, no icon appears on the iPhone Home Screen, and it may not install on your watch automatically. If WristShot isn't on your watch, use any of these:
+
+- **From your purchases on the watch** (no searching): Open the App Store on your watch, scroll to the bottom, tap Account > Purchased, then find WristShot and download it.
+- **From your iPhone**: Open the Watch app on your iPhone, tap My Watch > Apps, then scroll down to Available Apps. If WristShot is listed, tap Install next to it.
+- **Search on the watch**: Search for "WristShot" in the App Store on your watch, then tap Get.
+
+To have watch apps you get on your iPhone install automatically in the future, open the Watch app on your iPhone, tap My Watch > App Store, and turn on Automatic Downloads.
+
 ## Getting started
 
 1. Make sure the camera is activated, turned on, charged and in video mode.
@@ -35,6 +45,8 @@ Tapping it opens WristShot and searches for your camera. The widget doesn't show
 - **Wake on Wrist Raise**: Keep it on (it's on by default). Double Tap doesn't work after the screen dims or turns off. Raise your wrist, then double tap within 4–5 seconds. Turning the Digital Crown also wakes the screen.
 
 ## FAQ
+
+**I downloaded WristShot on my iPhone but can't find it.** It installs only on the watch, so there is no icon on the iPhone. If it isn't on your watch either, see "Install it on your watch" above.
 
 **The watch went back to the watch face after a few minutes. How do I stop recording?** The camera keeps recording. Reopen WristShot, select the camera and stop from the watch, or stop it on the camera itself. The Return to Clock setting above prevents this.
 
