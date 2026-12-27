@@ -2,7 +2,7 @@
 
 [简体中文](README.md)
 
-WristShot is a standalone Apple Watch app that starts and stops recording on DJI action cameras over a direct Bluetooth connection. This page covers version 0.5.1.
+WristShot is a standalone Apple Watch app that starts and stops recording on DJI action cameras over a direct Bluetooth connection. This page covers version 0.6.0.
 
 ## Compatibility
 
@@ -20,6 +20,13 @@ WristShot is a standalone Apple Watch app that starts and stops recording on DJI
 5. On watches with Double Tap, the gesture can connect to the first camera in the list and start or stop recording. On other watches, use the buttons or AssistiveTouch.
 
 No iPhone relay is needed while recording, and the Nano's Vision Dock can be detached and turned off. The camera has to stay reachable, and WristShot has to stay open on the watch.
+
+## Open it from the Smart Stack or watch face (0.6.0 or later)
+
+- **Smart Stack**: From the watch face, turn the Digital Crown up, scroll to the bottom, tap Edit, then tap the add button and choose WristShot.
+- **Watch face**: Touch and hold the face, tap Edit, swipe left to the end, tap a complication, turn the Digital Crown to choose WristShot, then press the crown to save.
+
+Tapping it opens WristShot and searches for your camera. The widget doesn't show connection or recording status and can't start or stop recording; always check the status in the app.
 
 ## Before long recordings, set up your watch
 
